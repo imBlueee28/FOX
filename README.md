@@ -8,7 +8,7 @@ The design is modular – each step of the analysis is encapsulated in separate 
 
 
 ### Setting up the code
-1. Downlowad the directory in your local area
+1. Download the directory in your local area
 >git clone https://github.com/HALO-DM/FOX
 
 2. Make sure you  install all dependencies by
@@ -23,6 +23,8 @@ going into the FOX directory
 - run a simulation
 > python scripts/simulation/simulate_run_yaml.py configs/simulate_run.yaml
 
+- run the current simulation
+> python scripts/simulation/simulate_run_yaml_working.py configs/simulate_run_working.yaml
 ---
 ### Repository structure
 ```text
